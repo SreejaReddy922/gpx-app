@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.App {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+button {
+  min-height: 36px;
+  min-width: 72px;
+}
+
+/* Mobile-first responsive styles */
+@media (max-width: 768px) {
+  .upload-btn {
+    bottom: 180px !important;
+    top: auto !important;
+    right: 10px !important;
+  }
+
+  .results-panel {
+    font-size: 12px;
+    padding: 8px !important;
+  }
+
+  .elevation-chart {
+    height: 100px !important;
+  }
+
+  button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
